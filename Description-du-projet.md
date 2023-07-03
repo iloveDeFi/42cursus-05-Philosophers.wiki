@@ -1,0 +1,1 @@
+Le projet "Philosophers" à l'école 42 est un exercice classique pour mettre en pratique les concepts de synchronisation et de gestion des ressources partagées. Le but du projet est de simuler le problème des philosophes qui dînent, où chaque philosophe doit alterner entre la pensée et le repas, en utilisant des fourchettes partagées. 
